@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import { Figtree, Gabarito } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import { SITE_NAME } from "@/lib/site";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from "@/lib/site";
 import "./globals.css";
 
 const figtree = Figtree({
@@ -17,9 +22,32 @@ const gabarito = Gabarito({
 });
 
 export const metadata: Metadata = {
-  title: SITE_NAME,
-  description:
-    "A friendly ping pong group for adults in Greenville, SC. Every skill level welcome. Come solo or bring a friend.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_TITLE,
+    template: `%s | ${SITE_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
