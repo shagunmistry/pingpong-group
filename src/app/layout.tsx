@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Figtree, Gabarito } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { SITE_NAME } from "@/lib/site";
 import "./globals.css";
 
@@ -24,7 +25,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${figtree.variable} ${gabarito.variable}`} data-scroll-behavior="smooth">
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
