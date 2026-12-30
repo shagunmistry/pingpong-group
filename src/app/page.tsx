@@ -2,6 +2,7 @@ import Faq from "@/components/Faq";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Join from "@/components/Join";
+import League from "@/components/League";
 import Night from "@/components/Night";
 import Players from "@/components/Players";
 import Rules from "@/components/Rules";
@@ -22,6 +23,7 @@ export default function Home() {
       <Header />
       <main id="top">
         <Hero />
+        <League />
         <Players />
         <Night />
         <Rules />

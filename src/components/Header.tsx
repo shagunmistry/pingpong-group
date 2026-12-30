@@ -11,6 +11,7 @@ export default function Header() {
           {SITE_NAME}
         </a>
         <nav aria-label="Page">
+          <a href="#league">Pilot season</a>
           <a href="#night">What to expect</a>
           <a href="#rules">Quick rules</a>
           <a href="#questions">Questions</a>

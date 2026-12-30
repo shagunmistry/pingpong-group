@@ -4,12 +4,12 @@ export default function Join() {
   return (
     <section className="band join" id="join">
       <div className="in">
-        <h2>See you at the table</h2>
-        <p>Join {SITE_NAME} on Meetup to hear about our first night and help shape what this becomes.</p>
+        <h2>Come play in the pilot</h2>
+        <p>Join {SITE_NAME} on Meetup. The pilot season is free, and the venue and first night will be posted there first.</p>
         <a className="btn dark" href={MEETUP_URL}>
           Join on Meetup
         </a>
-        <small>meetup.com/greenville-ping-pong</small>
+        <small>meetup.com/greenville-ping-pong · free to join</small>
       </div>
       <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
         <circle cx="600" cy="190" r="112" fill="url(#ballg)" />

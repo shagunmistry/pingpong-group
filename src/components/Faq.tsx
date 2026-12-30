@@ -6,7 +6,7 @@ export default function Faq() {
       <div className="in split faq">
         <div>
           <h2>Good questions</h2>
-          <p className="lead">We&apos;re just getting started, so a few answers are still being worked out. Early members get to help decide.</p>
+          <p className="lead">We&apos;re just getting the pilot off the ground, so a few details are still being locked in. Early members get to help decide.</p>
         </div>
         <div>
           {FAQ_QUESTIONS.map((item, i) => (

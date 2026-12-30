@@ -9,9 +9,9 @@ export default function Hero() {
             <h1>Come play ping pong in Greenville</h1>
             <p>A friendly group for adults of every skill level. Come solo or bring a friend. We&apos;ll find you a game.</p>
             <a className="btn" href={MEETUP_URL}>
-              Join the group
+              Join the free pilot
             </a>
-            <small>Brand new, and looking for our first players.</small>
+            <small>Free pilot season. Venue and first night announced on Meetup.</small>
           </div>
           <div className="pic">
             <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Two ping pong paddles hitting an orange ball across a blue table">
