@@ -1,4 +1,5 @@
 import { MEETUP_URL, SITE_NAME } from "@/lib/site";
+import TrackedLink from "./TrackedLink";
 
 export default function Join() {
   return (
@@ -6,9 +7,14 @@ export default function Join() {
       <div className="in">
         <h2>Come play in the pilot</h2>
         <p>Join {SITE_NAME} on Meetup. The pilot season is free, and the venue and first night will be posted there first.</p>
-        <a className="btn dark" href={MEETUP_URL}>
+        <TrackedLink
+          className="btn dark"
+          href={MEETUP_URL}
+          event="meetup_click"
+          properties={{ location: "join" }}
+        >
           Join on Meetup
-        </a>
+        </TrackedLink>
         <small>meetup.com/greenville-ping-pong · free to join</small>
       </div>
       <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">

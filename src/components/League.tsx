@@ -1,4 +1,5 @@
 import { LEAGUE, MEETUP_URL } from "@/lib/site";
+import TrackedLink from "./TrackedLink";
 
 const STEPS = [
   {
@@ -38,9 +39,14 @@ export default function League() {
           ))}
         </ol>
         <p className="league-cta">
-          <a className="btn" href={MEETUP_URL}>
+          <TrackedLink
+            className="btn"
+            href={MEETUP_URL}
+            event="meetup_click"
+            properties={{ location: "league" }}
+          >
             Join the pilot on Meetup
-          </a>
+          </TrackedLink>
         </p>
       </div>
     </section>

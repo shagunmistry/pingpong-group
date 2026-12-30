@@ -1,4 +1,5 @@
 import { MEETUP_URL } from "@/lib/site";
+import TrackedLink from "./TrackedLink";
 
 export default function Hero() {
   return (
@@ -8,9 +9,14 @@ export default function Hero() {
           <div className="say">
             <h1>Come play ping pong in Greenville</h1>
             <p>A friendly group for adults of every skill level. Come solo or bring a friend. We&apos;ll find you a game.</p>
-            <a className="btn" href={MEETUP_URL}>
+            <TrackedLink
+              className="btn"
+              href={MEETUP_URL}
+              event="meetup_click"
+              properties={{ location: "hero" }}
+            >
               Join the free pilot
-            </a>
+            </TrackedLink>
             <small>Free pilot season. Venue and first night announced on Meetup.</small>
           </div>
           <div className="pic">

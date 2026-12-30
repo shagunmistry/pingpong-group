@@ -1,4 +1,5 @@
 import { MEETUP_URL, SITE_NAME } from "@/lib/site";
+import TrackedLink from "./TrackedLink";
 
 export default function Header() {
   return (
@@ -16,9 +17,14 @@ export default function Header() {
           <a href="#rules">Quick rules</a>
           <a href="#questions">Questions</a>
         </nav>
-        <a className="btn" href={MEETUP_URL}>
+        <TrackedLink
+          className="btn"
+          href={MEETUP_URL}
+          event="meetup_click"
+          properties={{ location: "header" }}
+        >
           Join us
-        </a>
+        </TrackedLink>
       </div>
     </header>
   );

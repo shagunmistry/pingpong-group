@@ -1,3 +1,6 @@
+"use client";
+
+import { track } from "@vercel/analytics";
 import { FAQ_QUESTIONS } from "@/lib/faq";
 
 export default function Faq() {
@@ -11,7 +14,16 @@ export default function Faq() {
         <div>
           {FAQ_QUESTIONS.map((item, i) => (
             <details key={item.q} open={i === 0}>
-              <summary>{item.q}</summary>
+              <summary
+                onClick={(e) => {
+                  const details = e.currentTarget.closest("details");
+                  if (details && !details.open) {
+                    track("faq_open", { question: item.q });
+                  }
+                }}
+              >
+                {item.q}
+              </summary>
               <p>{item.a}</p>
             </details>
           ))}
